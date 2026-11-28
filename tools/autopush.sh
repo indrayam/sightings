@@ -82,6 +82,30 @@ for n, it in enumerate(items):
             errs.append(f"{where}: each source needs a string label and a string or null url")
 if not isinstance(d.get("categories", []), list) or not all(isinstance(c, dict) for c in d.get("categories", [])):
     errs.append("categories must be a list of objects")
+filters = d.get("filters")
+if filters is not None:
+    if not isinstance(filters, dict):
+        errs.append("filters must be an object")
+    else:
+        for k in ("search_placeholder", "category_all_label"):
+            if filters.get(k) is not None and not isinstance(filters[k], str):
+                errs.append(f"filters.{k} must be str or null")
+        rec = filters.get("recency")
+        if rec is not None:
+            if not isinstance(rec, list) or not rec:
+                errs.append("filters.recency must be a non-empty list")
+            else:
+                for n, r in enumerate(rec):
+                    if not (isinstance(r, dict) and isinstance(r.get("id"), str) and r["id"]
+                            and isinstance(r.get("label"), str)
+                            and (r.get("days") is None or (kind(r["days"], int) and r["days"] > 0))
+                            and isinstance(r.get("default", False), bool)):
+                        errs.append(f"filters.recency[{n}] needs a string id and label, and a positive int days or none")
+                rids = [r.get("id") for r in rec if isinstance(r, dict)]
+                if len(rids) != len(set(rids)):
+                    errs.append("filters.recency has duplicate ids")
+                if sum(1 for r in rec if isinstance(r, dict) and r.get("default") is True) > 1:
+                    errs.append("filters.recency has more than one default")
 if errs:
     print("; ".join(errs[:10])); sys.exit(1)
 if d.get("count") != len(items):

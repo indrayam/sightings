@@ -299,11 +299,20 @@
     data = json;
     // Tolerate malformed entries so one bad item can't take down the page.
     data.items = (Array.isArray(json.items) ? json.items : []).filter(isObject).map(normalizeItem);
-    if (json.filters && Array.isArray(json.filters.recency) && json.filters.recency.length) {
-      recencies = json.filters.recency;
-    }
-    if (json.filters && json.filters.search_placeholder) {
-      els.search.placeholder = json.filters.search_placeholder;
+    // Keep only well-formed recency tabs; fall back to the defaults if none are.
+    var filters = isObject(json.filters) ? json.filters : {};
+    data.filters = filters;
+    var seen = {};
+    var custom = (Array.isArray(filters.recency) ? filters.recency : []).filter(function (r) {
+      var ok =
+        isObject(r) && typeof r.id === "string" && r.id && typeof r.label === "string" && !seen[r.id] &&
+        (r.days == null || (typeof r.days === "number" && r.days > 0));
+      if (ok) seen[r.id] = true;
+      return ok;
+    });
+    if (custom.length) recencies = custom;
+    if (typeof filters.search_placeholder === "string" && filters.search_placeholder) {
+      els.search.placeholder = filters.search_placeholder;
     }
 
     categories = (Array.isArray(json.categories) ? json.categories : []).filter(isObject);
