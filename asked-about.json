@@ -4,10 +4,10 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-11-28T17:26:27-06:00",
+  "updated": "2026-11-29T05:58:54-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 45,
+  "count": 46,
   "categories": [
     {
       "id": "agents-harnesses",
@@ -42,7 +42,7 @@
     {
       "id": "infra-platforms",
       "label": "Infra & platforms",
-      "count": 5
+      "count": 6
     },
     {
       "id": "diagrams-ui",
@@ -93,6 +93,35 @@
     }
   },
   "items": [
+    {
+      "id": "zero-egress-object-storage-cloudflare-r2-vs-tigris",
+      "tech": "Zero-egress object storage (Cloudflare R2 vs Tigris)",
+      "href": "https://developers.cloudflare.com/r2/pricing/",
+      "cat": "Infra & platforms",
+      "cat_id": "infra-platforms",
+      "times": 1,
+      "why": "Stack rule — never default to egress-billed storage: Tigris (`fly storage create`) is the default for Fly apps, R2 for heavy public bytes or already behind Cloudflare, S3 only when AWS integration forces it. Free egress ≠ free: request fees still apply (Cloudflare's example of 10M reads/day ≈ $104/mo). Pricing verified Nov 28: R2 Standard $0.015/GB-mo, Class A $4.50/M, Class B $0.36/M, egress free (free tier 10 GB-mo, 1M Class A, 10M Class B); Tigris Standard $0.02/GB-mo, Class A $0.005/1k, Class B $0.0005/1k, egress free (free 5 GB, 10k A, 100k B). S3 egress is ~$0.09/GB, so 20 TB of downloads is a four-figure bill. Rust: `aws-sdk-s3` or `object_store` with a custom endpoint.",
+      "sources": [
+        {
+          "label": "krish post",
+          "url": "https://x.com/ecstasycoffee/status/2126613045795573811"
+        },
+        {
+          "label": "R2 pricing",
+          "url": "https://developers.cloudflare.com/r2/pricing/"
+        },
+        {
+          "label": "Tigris pricing",
+          "url": "https://www.tigrisdata.com/pricing/"
+        }
+      ],
+      "ref": "First Nov 28, 10:50 PM CT",
+      "last": "2026-11-28",
+      "first_referenced": "2026-11-28T22:50:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-11-28T22:50:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "cargo-gc",
       "tech": "cargo-gc",
