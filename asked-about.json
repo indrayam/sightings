@@ -4,10 +4,10 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-11-27T11:40:25-06:00",
+  "updated": "2026-11-28T17:26:27-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 43,
+  "count": 45,
   "categories": [
     {
       "id": "agents-harnesses",
@@ -32,12 +32,12 @@
     {
       "id": "terminals-editors",
       "label": "Terminals & editors",
-      "count": 5
+      "count": 6
     },
     {
       "id": "rust-data",
       "label": "Rust & data",
-      "count": 4
+      "count": 5
     },
     {
       "id": "infra-platforms",
@@ -93,6 +93,142 @@
     }
   },
   "items": [
+    {
+      "id": "cargo-gc",
+      "tech": "cargo-gc",
+      "href": "https://cargo-gc.leostera.dev",
+      "cat": "Rust & data",
+      "cat_id": "rust-data",
+      "times": 1,
+      "why": "Wrapper (`cargo gc build/test/clippy/nextest run`) that after each command removes `target/` artifacts current builds can no longer use (stale units from old dep versions/features, incremental caches), so `target/` stays near first-build size; unlike `cargo clean` nothing needed is rebuilt. Author benchmark (50 commits): macOS 73–90% less (tauri 9.7 vs 54.9 GiB); Linux Codex only 14.8% (incremental caches). Install via brew tap leostera/cargo-gc or `cargo install --git` (crates.io `cargo-gc` is an unrelated placeholder). Keeps `target/` bounded for local agents building Rust commit after commit on Mac/beast (pairs with clove's per-clone `target/`); no value on ephemeral cloud-agent VMs; brand new (0 stars); low-risk wrapper — try `cargo gc --unused --dry-run` on biggest local repo, else parked.",
+      "sources": [
+        {
+          "label": "Leo post",
+          "url": "https://x.com/leostera/status/2126723655778676848"
+        },
+        {
+          "label": "cargo-gc site",
+          "url": "https://cargo-gc.leostera.dev"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leostera/cargo-gc"
+        }
+      ],
+      "ref": "First Nov 28, 5:17 PM CT",
+      "last": "2026-11-28",
+      "first_referenced": "2026-11-28T17:17:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-11-28T17:17:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "clove",
+      "tech": "clove",
+      "href": "https://clove.fast",
+      "cat": "Terminals & editors",
+      "cat_id": "terminals-editors",
+      "times": 1,
+      "why": "Copy-on-write git worktrees from a warmed golden image (APFS clonefile disk images on macOS, btrfs snapshots on Linux), by Pierre Borckmans. Deps, dev shell (mise/direnv/nix), .env, and cargo target/ already present; about 1s and 6 MB per worktree per the author's benchmark, versus 72s and 3.1 GB. CLI, TUI, and desktop app with --json, plus `clove agents install` for Claude Code and Codex. Useful mainly for parallel local agents on Rust repos (warm target/ avoids cold compiles); parked vs Worktrunk since most parallel work runs on Cursor cloud VMs, it's new/single-author, and mounted APFS images may confuse watchers/Spotlight.",
+      "sources": [
+        {
+          "label": "Arnav Gupta post",
+          "url": "https://x.com/championswimmer/status/2126748226384728219"
+        },
+        {
+          "label": "clove.fast",
+          "url": "https://clove.fast"
+        }
+      ],
+      "ref": "First Nov 28, 2:54 PM CT",
+      "last": "2026-11-28",
+      "first_referenced": "2026-11-28T14:54:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-11-28T14:54:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "rex-superlogical",
+      "tech": "Rex (Superlogical)",
+      "href": "https://x.com/mitchellh/status/2122464126240989217",
+      "cat": "Terminals & editors",
+      "cat_id": "terminals-editors",
+      "times": 3,
+      "why": "Mitchell's demo of remote copy/paste, drag/drop, and port forwarding; asked for a getting-started tutorial for the Mac + beast, which Finn saved to indrayam/cli-stack. On Nov 20 asked whether Prized's Rex devbox guide adds anything to Oppie's Rex HOWTO: it adds the preview channel flag, Add Remote Host in the app, rex skill setup for agents, and a short troubleshooting list. Nov 28: Mark Holton's article on addressable panes (Claude Code plans, Codex reviews through rex split/send/capture) prompted a tutorial refresh: rex cp is now in preview, the install script defaults to the preview channel, and a new agents section was added.",
+      "sources": [
+        {
+          "label": "Demo post",
+          "url": "https://x.com/mitchellh/status/2122464126240989217"
+        },
+        {
+          "label": "Install docs",
+          "url": "https://www.superlogical.com/rex/docs/installation"
+        },
+        {
+          "label": "Linux install",
+          "url": "https://www.superlogical.com/rex/docs/linux/installation"
+        },
+        {
+          "label": "Rex over SSH post (Nov 19)",
+          "url": "https://x.com/mitchellh/status/2123516770812387809"
+        },
+        {
+          "label": "Rex-on-exe (exe.dev blog)",
+          "url": "https://blog.exe.dev/rex"
+        },
+        {
+          "label": "Hudson Griffith post (Nov 20)",
+          "url": "https://x.com/hudson_gri/status/2123844341768880169"
+        },
+        {
+          "label": "Prized Rex devbox guide",
+          "url": "https://prized.dev/docs/rex"
+        },
+        {
+          "label": "Mark Holton post (Nov 27)",
+          "url": "https://x.com/MarkHolton/status/2126543324567974371"
+        },
+        {
+          "label": "Exploring Rex (Part 1): addressable panes",
+          "url": "https://holtonma.github.io/posts/exploring-rex-part-1-addressable-panes/"
+        }
+      ],
+      "ref": "First Nov 16, 10:36 PM CT · Last Nov 28, 11:17 AM CT",
+      "last": "2026-11-28",
+      "first_referenced": "2026-11-16T22:36:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-11-28T11:17:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "gpui",
+      "tech": "GPUI",
+      "href": "https://www.gpui.rs/",
+      "cat": "Diagrams & UI",
+      "cat_id": "diagrams-ui",
+      "times": 2,
+      "why": "Discord chose Zed's GPU UI framework over Tauri. The leading option if you ever want a native Rust desktop UI. Nov 27: GPUI 201 tutorial written; crates.io gpui 0.2.2 is stale, use gpui-pre snapshots; still parked.",
+      "sources": [
+        {
+          "label": "Site",
+          "url": "https://www.gpui.rs/"
+        },
+        {
+          "label": "Zed post",
+          "url": "https://x.com/zeddotdev/status/2126350927741509726"
+        },
+        {
+          "label": "Code to the Moon: Discord's Rust Rewrite Uses This Next-Level Framework",
+          "url": "https://www.youtube.com/watch?v=tNiHfcaqPcY"
+        }
+      ],
+      "ref": "First Nov 9 (time n/a) · Last Nov 27, 11:32 PM CT",
+      "last": "2026-11-27",
+      "first_referenced": "2026-11-09",
+      "first_has_time": false,
+      "last_referenced": "2026-11-27T23:32:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "deser",
       "tech": "deser",
@@ -323,51 +459,6 @@
       "first_referenced": "2026-11-23T10:54:00-06:00",
       "first_has_time": true,
       "last_referenced": "2026-11-23T10:54:00-06:00",
-      "last_has_time": true
-    },
-    {
-      "id": "rex-superlogical",
-      "tech": "Rex (Superlogical)",
-      "href": "https://x.com/mitchellh/status/2122464126240989217",
-      "cat": "Terminals & editors",
-      "cat_id": "terminals-editors",
-      "times": 2,
-      "why": "Mitchell's demo of remote copy/paste, drag/drop, and port forwarding; asked for a getting-started tutorial for the Mac + beast, which Finn saved to indrayam/cli-stack. On Nov 20 asked whether Prized's Rex devbox guide adds anything to Oppie's Rex HOWTO: it adds the preview channel flag, Add Remote Host in the app, rex skill setup for agents, and a short troubleshooting list.",
-      "sources": [
-        {
-          "label": "Demo post",
-          "url": "https://x.com/mitchellh/status/2122464126240989217"
-        },
-        {
-          "label": "Install docs",
-          "url": "https://www.superlogical.com/rex/docs/installation"
-        },
-        {
-          "label": "Linux install",
-          "url": "https://www.superlogical.com/rex/docs/linux/installation"
-        },
-        {
-          "label": "Rex over SSH post (Nov 19)",
-          "url": "https://x.com/mitchellh/status/2123516770812387809"
-        },
-        {
-          "label": "Rex-on-exe (exe.dev blog)",
-          "url": "https://blog.exe.dev/rex"
-        },
-        {
-          "label": "Hudson Griffith post (Nov 20)",
-          "url": "https://x.com/hudson_gri/status/2123844341768880169"
-        },
-        {
-          "label": "Prized Rex devbox guide",
-          "url": "https://prized.dev/docs/rex"
-        }
-      ],
-      "ref": "First Nov 16, 10:36 PM CT · Last Nov 20, 11:04 PM CT",
-      "last": "2026-11-20",
-      "first_referenced": "2026-11-16T22:36:00-06:00",
-      "first_has_time": true,
-      "last_referenced": "2026-11-20T23:04:00-06:00",
       "last_has_time": true
     },
     {
@@ -614,27 +705,6 @@
       "first_referenced": "2026-09-19",
       "first_has_time": false,
       "last_referenced": "2026-11-10",
-      "last_has_time": false
-    },
-    {
-      "id": "gpui",
-      "tech": "GPUI",
-      "href": "https://www.gpui.rs/",
-      "cat": "Diagrams & UI",
-      "cat_id": "diagrams-ui",
-      "times": 1,
-      "why": "Discord chose Zed's GPU UI framework over Tauri. The leading option if you ever want a native Rust desktop UI.",
-      "sources": [
-        {
-          "label": "Site",
-          "url": "https://www.gpui.rs/"
-        }
-      ],
-      "ref": "Nov 9 (time n/a)",
-      "last": "2026-11-09",
-      "first_referenced": "2026-11-09",
-      "first_has_time": false,
-      "last_referenced": "2026-11-09",
       "last_has_time": false
     },
     {
