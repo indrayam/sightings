@@ -4,15 +4,15 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-11-29T05:58:54-06:00",
+  "updated": "2026-11-30T21:55:06-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 46,
+  "count": 47,
   "categories": [
     {
       "id": "agents-harnesses",
       "label": "Agents & harnesses",
-      "count": 10
+      "count": 11
     },
     {
       "id": "ai-coding-tools",
@@ -93,6 +93,31 @@
     }
   },
   "items": [
+    {
+      "id": "strands-harness-sdk-in-rust",
+      "tech": "Strands Harness + SDK in Rust",
+      "href": "https://strandsagents.com/blog/strands-agents-rust-harness-sdk/",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 1,
+      "why": "He asked whether to save Clare Liguori's post that AWS's Strands agent harness and SDK now exist in Rust (v0.1.0 preview, crates `strands-harness` and `strands`, Tokio-based, built with the open-sourced Strands Factory). It's the first big-vendor Rust agent harness and fits his model-plus-harness view and Rust-first stack; parked in Rust experimental on Nov 30, and AWS's Lambda cold-start/memory numbers are vendor claims.",
+      "sources": [
+        {
+          "label": "X post by Clare Liguori",
+          "url": "https://x.com/clare_liguori/status/2127604434398314860"
+        },
+        {
+          "label": "Strands blog",
+          "url": "https://strandsagents.com/blog/strands-agents-rust-harness-sdk/"
+        }
+      ],
+      "ref": "First Nov 30, 9:45 PM CT · Last Nov 30, 9:45 PM CT",
+      "last": "2026-11-30",
+      "first_referenced": "2026-11-30T21:45:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-11-30T21:45:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "zero-egress-object-storage-cloudflare-r2-vs-tigris",
       "tech": "Zero-egress object storage (Cloudflare R2 vs Tigris)",
