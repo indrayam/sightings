@@ -4,15 +4,15 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-11-30T21:55:06-06:00",
+  "updated": "2026-12-01T20:36:30-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 47,
+  "count": 49,
   "categories": [
     {
       "id": "agents-harnesses",
       "label": "Agents & harnesses",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai-coding-tools",
@@ -42,7 +42,7 @@
     {
       "id": "infra-platforms",
       "label": "Infra & platforms",
-      "count": 6
+      "count": 7
     },
     {
       "id": "diagrams-ui",
@@ -93,6 +93,60 @@
     }
   },
   "items": [
+    {
+      "id": "datadog-pg-proxy-open-source-postgres-proxy-in-go",
+      "tech": "Datadog PG Proxy (open-source Postgres proxy in Go)",
+      "href": "https://www.datadoghq.com/blog/open-source-pg-proxy/",
+      "cat": "Infra & platforms",
+      "cat_id": "infra-platforms",
+      "times": 1,
+      "why": "He flagged it as important to track. Datadog open-sourced (Dec 1) the Go PostgreSQL proxy that fronts thousands of its Postgres hosts: a PgBouncer drop-in app or an embeddable Go library. Multi-core transaction pooling with named prepared statements (PgBouncer is single-threaded), opt-in dynamic routing (pg_proxy.dynamic_routing=true) that sends read-only transactions to replicas and keeps anything ambiguous on the primary, central re-pointing of a database to a new backend with no app connection-string change (the migration pattern), auth hooks for service identity, and OpenTelemetry or Datadog spans. Datadog-reported scale: 4 trillion messages a month, 200M+ authentications a day, 600K+ open client connections. Caveats: its JWT auth, autoscaling and load-shedding stay internal for now. Neon's own pooler is still enough for a solo Axum/SQLx app, so parked as explore-only: study the routing and migration design, and consider it if a platform at work needs a pooler.",
+      "sources": [
+        {
+          "label": "Datadog Developers post (Dec 1)",
+          "url": "https://x.com/datadogdevs/status/2127851879405088994"
+        },
+        {
+          "label": "Datadog blog",
+          "url": "https://www.datadoghq.com/blog/open-source-pg-proxy/"
+        }
+      ],
+      "ref": "First Dec 1, 8:35 PM CT · Last Dec 1, 8:35 PM CT",
+      "last": "2026-12-01",
+      "first_referenced": "2026-12-01T20:35:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-01T20:35:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "google-ax-open-agent-runtime-task-agent-workspace-gateway",
+      "tech": "Google AX: open agent runtime (Task / Agent / Workspace / Gateway)",
+      "href": "https://rakyll.org/ax/",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 1,
+      "why": "Google's open-source Go runtime (parked explore-only Oct 18; Jaana Dogan's write-up published Dec 1) that treats a chat assistant, an autonomous agent and a swarm as the same parts wired differently. Six objects: Task (sandboxed, stateful, suspendable unit of work), Agent (orchestrator/control loop), Workspace (prepared filesystem snapshot), Gateway (network policy and credential injection, so the sandbox never holds secrets), Model, and Session (append-only log). Main question: who decides the swarm's shape (users own the trade-offs, the model owns the shape, the runtime enforces limits). It maps onto the Model + Harness + Tool Runners picture from the Unified Claude visuals (Gateway ~ connector gateway, Task ~ microVM, Agent ~ harness loop) and fits your enterprise DevOps platform work as Kubernetes-style for agent tasks. Open problems she names: over-sharing collapses teams onto one idea, no trustworthy up-front cost or time estimates, and no swarm benchmarks.",
+      "sources": [
+        {
+          "label": "Jaana Dogan post (Dec 1)",
+          "url": "https://x.com/rakyll/status/2127870501167284435"
+        },
+        {
+          "label": "AX write-up (rakyll.org)",
+          "url": "https://rakyll.org/ax/"
+        },
+        {
+          "label": "google/ax repo",
+          "url": "https://github.com/google/ax"
+        }
+      ],
+      "ref": "First Dec 1, 4:12 PM CT · Last Dec 1, 4:12 PM CT",
+      "last": "2026-12-01",
+      "first_referenced": "2026-12-01T16:12:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-01T16:12:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "strands-harness-sdk-in-rust",
       "tech": "Strands Harness + SDK in Rust",
