@@ -4,25 +4,25 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-12-01T20:36:30-06:00",
+  "updated": "2026-12-06T05:58:47-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 49,
+  "count": 55,
   "categories": [
     {
       "id": "agents-harnesses",
       "label": "Agents & harnesses",
-      "count": 12
+      "count": 15
     },
     {
       "id": "ai-coding-tools",
       "label": "AI coding tools",
-      "count": 6
+      "count": 7
     },
     {
       "id": "models",
       "label": "Models",
-      "count": 1
+      "count": 2
     },
     {
       "id": "standards-practices",
@@ -47,7 +47,7 @@
     {
       "id": "diagrams-ui",
       "label": "Diagrams & UI",
-      "count": 2
+      "count": 3
     }
   ],
   "filters": {
@@ -93,6 +93,185 @@
     }
   },
   "items": [
+    {
+      "id": "opencode",
+      "tech": "OpenCode",
+      "href": "https://github.com/anomalyco/opencode",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 4,
+      "why": "An open harness that works with any model provider, weighed against Codex and Cursor, then the company behind it. On Dec 5 you asked again whether to run it in place of Grok Build for your OpenRouter models (Google, Meta, Chinese), and whether its desktop app lets you rebind shortcuts (it does, in Settings). Still on the watch list; you haven't decided.",
+      "sources": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/anomalyco/opencode"
+        },
+        {
+          "label": "OpenRouter + OpenCode",
+          "url": "https://openrouter.ai/docs/cookbook/coding-agents/opencode-integration"
+        },
+        {
+          "label": "Desktop app",
+          "url": "https://opencode.ai/desktop"
+        }
+      ],
+      "ref": "First Oct 3 (time n/a) · Last Dec 5, 10:25 PM CT",
+      "last": "2026-12-05",
+      "first_referenced": "2026-10-03",
+      "first_has_time": false,
+      "last_referenced": "2026-12-05T22:25:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "t3code",
+      "tech": "T3Code",
+      "href": "https://github.com/pingdotgg/t3code",
+      "cat": "AI coding tools",
+      "cat_id": "ai-coding-tools",
+      "times": 2,
+      "why": "Theo's desktop front end for coding agents, first researched with Herdr and pi-durable. On Dec 5 you asked for a steel-man case for using it in place of Grok Build: it isn't a harness, it drives the agents you already have (Claude Code, Codex, Grok Build, OpenCode), so it's a UI choice beside OpenCode rather than a swap.",
+      "sources": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "label": "T3 Code FAQ",
+          "url": "https://t3.codes/docs/faq"
+        }
+      ],
+      "ref": "First date n/a · Last Dec 5, 8:45 PM CT",
+      "last": "2026-12-05",
+      "first_referenced": null,
+      "first_has_time": false,
+      "last_referenced": "2026-12-05T20:45:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "grok-build-formerly-cursor",
+      "tech": "Grok Build (formerly Cursor)",
+      "href": "https://grok.com/product/build",
+      "cat": "AI coding tools",
+      "cat_id": "ai-coding-tools",
+      "times": 2,
+      "why": "Cursor became Grok Build on Nov 30, and it's your desktop agent for OpenRouter models. You asked what the context meter in a Grok Build CLI session means (Dec 4), then whether the desktop app lets you rebind keyboard shortcuts (Dec 5). It does, through VS Code's shortcut editor; the TUI's cli.json bindings don't carry over to the desktop app.",
+      "sources": [
+        {
+          "label": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        },
+        {
+          "label": "@build announcement",
+          "url": "https://x.com/build/status/2127470300136964424"
+        }
+      ],
+      "ref": "First Dec 4, 6:51 PM CT · Last Dec 5, 10:26 PM CT",
+      "last": "2026-12-05",
+      "first_referenced": "2026-12-04T18:51:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-05T22:26:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "your-claude-profile-codex-grok-build",
+      "tech": "Your Claude profile (Codex + Grok Build)",
+      "href": "https://x.com/dani_avila7/status/2128977054557458540",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 1,
+      "why": "Dani Avila's post on Claude's \"Your Claude\" instructions prompted you to ask for a lean personal profile in Markdown. It's now one shared profile: a section in ~/.codex/AGENTS.md and a Grok Build rule at ~/.grok/rules/your-claude-profile.md, on the Mac, homelab and homelab1, and you paste the same text into Claude.",
+      "sources": [
+        {
+          "label": "Dani Avila post",
+          "url": "https://x.com/dani_avila7/status/2128977054557458540"
+        }
+      ],
+      "ref": "Dec 5, 4:07 PM CT",
+      "last": "2026-12-05",
+      "first_referenced": "2026-12-05T16:07:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-05T16:07:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "bubblewrap-bwrap-sandbox",
+      "tech": "bubblewrap (bwrap) sandbox",
+      "href": "https://github.com/containers/bubblewrap",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 1,
+      "why": "The Codex and Grok CLI smoke tests failed on your Ubuntu servers until bubblewrap was installed, and you wanted the architecture behind that. The difference is sandbox defaults: Codex and Grok sandbox through bwrap on Linux, while Claude Code's sandbox is off unless you turn it on. Ubuntu 26.10's AppArmor userns profile matters here too.",
+      "sources": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/containers/bubblewrap"
+        }
+      ],
+      "ref": "Dec 4, 3:23 PM CT",
+      "last": "2026-12-04",
+      "first_referenced": "2026-12-04T15:23:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-04T15:23:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "draw-io-drawio-skill",
+      "tech": "draw.io (drawio skill)",
+      "href": "https://www.drawio.com/",
+      "cat": "Diagrams & UI",
+      "cat_id": "diagrams-ui",
+      "times": 1,
+      "why": "You tried the drawio skill on a 3-tier network diagram (load balancer, three app servers, database). draw.io Desktop 32.8.0 was installed on the Mac, so it exported a PNG as well. It's a hand-editable .drawio format to keep beside Disha's diagram-design and Mermaid.",
+      "sources": [
+        {
+          "label": "draw.io",
+          "url": "https://www.drawio.com/"
+        }
+      ],
+      "ref": "Dec 4, 7:01 PM CT",
+      "last": "2026-12-04",
+      "first_referenced": "2026-12-04T19:01:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-04T19:01:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "frontier-model-token-pricing-tokenomics",
+      "tech": "Frontier model token pricing (Tokenomics)",
+      "href": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/406d8228-2ef2-4714-aa40-03cc197628c0",
+      "cat": "Models",
+      "cat_id": "models",
+      "times": 1,
+      "why": "You asked for the latest per-token prices across the Anthropic, OpenAI and Google model families, in a terse table. It became the Tokenomics Page with Disha's price map, and the plan is a monthly refresh once you're happy with the format. It affects which harness and model you send each job to.",
+      "sources": [
+        {
+          "label": "Tokenomics Page",
+          "url": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/406d8228-2ef2-4714-aa40-03cc197628c0"
+        }
+      ],
+      "ref": "Dec 2, 9:28 AM CT",
+      "last": "2026-12-02",
+      "first_referenced": "2026-12-02T09:28:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-02T09:28:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "claude-app-mac-connection-device-access",
+      "tech": "Claude app Mac connection (device access)",
+      "href": null,
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 1,
+      "why": "You asked what Claude means by \"your Mac is connected\", how to test it, and why Claude (and macOS) asked about Downloads when Grok Bot didn't. The Claude app keeps a live link to Anthropic, so your Mac is a device a Claude session can use. macOS privacy permissions (TCC) are granted per app, so Claude got its own prompt.",
+      "sources": [],
+      "ref": "Dec 2, 8:42 AM CT",
+      "last": "2026-12-02",
+      "first_referenced": "2026-12-02T08:42:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-02T08:42:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "datadog-pg-proxy-open-source-postgres-proxy-in-go",
       "tech": "Datadog PG Proxy (open-source Postgres proxy in Go)",
@@ -942,27 +1121,6 @@
       "last_has_time": false
     },
     {
-      "id": "opencode",
-      "tech": "OpenCode",
-      "href": "https://github.com/anomalyco/opencode",
-      "cat": "Agents & harnesses",
-      "cat_id": "agents-harnesses",
-      "times": 3,
-      "why": "An open harness that works with any model provider, weighed against Codex and Cursor. Then the company behind it and its competition. On the watch list.",
-      "sources": [
-        {
-          "label": "Repo",
-          "url": "https://github.com/anomalyco/opencode"
-        }
-      ],
-      "ref": "First Oct 3 · Last Oct 8 (times n/a), plus a later ask about the company behind it (date n/a)",
-      "last": "2026-10-08",
-      "first_referenced": "2026-10-03",
-      "first_has_time": false,
-      "last_referenced": "2026-10-08",
-      "last_has_time": false
-    },
-    {
       "id": "pi",
       "tech": "Pi",
       "href": "https://github.com/earendil-works/pi",
@@ -1249,27 +1407,6 @@
       "first_referenced": "2026-09-29",
       "first_has_time": false,
       "last_referenced": "2026-09-29",
-      "last_has_time": false
-    },
-    {
-      "id": "t3code",
-      "tech": "T3Code",
-      "href": "https://github.com/pingdotgg/t3code",
-      "cat": "AI coding tools",
-      "cat_id": "ai-coding-tools",
-      "times": 1,
-      "why": "Researched with Herdr and pi-durable: Theo's GUI for coding agents, compared with your Claude Code and Codex CLIs.",
-      "sources": [
-        {
-          "label": "Repo",
-          "url": "https://github.com/pingdotgg/t3code"
-        }
-      ],
-      "ref": "Date n/a",
-      "last": "",
-      "first_referenced": null,
-      "first_has_time": false,
-      "last_referenced": null,
       "last_has_time": false
     },
     {
