@@ -110,6 +110,13 @@
     return parts.join(" \n ").toLowerCase();
   }
 
+  function defaultRecencyId() {
+    var def = recencies.find(function (r) {
+      return r.default;
+    });
+    return def ? def.id : "all";
+  }
+
   function matchesRecency(item, recencyId) {
     var r = recencies.find(function (x) {
       return x.id === recencyId;
@@ -128,10 +135,7 @@
 
   function readUrlState() {
     var params = new URLSearchParams(location.search);
-    var def = recencies.find(function (r) {
-      return r.default;
-    });
-    state.r = def ? def.id : "all";
+    state.r = defaultRecencyId();
     if (params.get("r") && recencies.some(function (r) { return r.id === params.get("r"); })) state.r = params.get("r");
     state.c = params.get("c") && hueById[params.get("c")] ? params.get("c") : "all";
     state.q = (params.get("q") || "").trim();
@@ -140,10 +144,7 @@
 
   function writeUrlState() {
     var params = new URLSearchParams();
-    var def = recencies.find(function (r) {
-      return r.default;
-    });
-    if (state.r !== (def ? def.id : "all")) params.set("r", state.r);
+    if (state.r !== defaultRecencyId()) params.set("r", state.r);
     if (state.c !== "all") params.set("c", state.c);
     if (state.q) params.set("q", state.q);
     var qs = params.toString();
@@ -229,10 +230,7 @@
       : '<p class="empty">No sightings match these filters.</p>';
     els.cards.setAttribute("aria-busy", "false");
 
-    var def = recencies.find(function (r) {
-      return r.default;
-    });
-    var filtered = state.r !== (def ? def.id : "all") || state.c !== "all" || state.q;
+    var filtered = state.r !== defaultRecencyId() || state.c !== "all" || state.q;
     var total = data.items.length;
     els.status.innerHTML =
       "Showing " + visible.length + " of " + total + (total === 1 ? " sighting" : " sightings") +
@@ -357,11 +355,8 @@
     });
     els.status.addEventListener("click", function (e) {
       if (e.target.id !== "reset-filters") return;
-      var def = recencies.find(function (r) {
-        return r.default;
-      });
       els.search.value = "";
-      update({ r: def ? def.id : "all", c: "all", q: "" }, els.search);
+      update({ r: defaultRecencyId(), c: "all", q: "" }, els.search);
     });
     var timer;
     els.search.addEventListener("input", function () {
