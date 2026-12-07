@@ -4,10 +4,10 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-12-06T05:58:47-06:00",
+  "updated": "2026-12-06T13:58:06-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 55,
+  "count": 58,
   "categories": [
     {
       "id": "agents-harnesses",
@@ -45,9 +45,9 @@
       "count": 7
     },
     {
-      "id": "diagrams-ui",
-      "label": "Diagrams & UI",
-      "count": 3
+      "id": "design-viz",
+      "label": "Design & Viz",
+      "count": 6
     }
   ],
   "filters": {
@@ -93,6 +93,77 @@
     }
   },
   "items": [
+    {
+      "id": "agentation",
+      "tech": "Agentation",
+      "href": "https://github.com/benjitaylor/agentation",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
+      "times": 1,
+      "why": "Disha recommended exploring it after you asked about it in her chat. Visual feedback toolbar for coding agents: drop `<Agentation />` into a React app, click an element or drag a region, and type a note. It turns that into markdown with selectors, positions and context an agent can act on. An optional local MCP server (`agentation-mcp`, port 4747) lets Claude Code, Codex and Grok Build read the notes and mark them acknowledged or resolved. Benji says it gets close to 10M installs a month. License is PolyForm Shield, not MIT, which is fine for personal use. React-only, so it fits your React/Next front ends, not CLI or Rust work. Worth a quick trial on the next UI project (explore, not adopt).",
+      "sources": [
+        {
+          "label": "Benji Taylor's X post",
+          "url": "https://x.com/benjitaylor/status/2129285841315037427"
+        },
+        {
+          "label": "agentation repo",
+          "url": "https://github.com/benjitaylor/agentation"
+        }
+      ],
+      "ref": "First Dec 6, 1:54 PM CT",
+      "last": "2026-12-06",
+      "first_referenced": "2026-12-06T13:54:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-06T13:54:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "extract-taste",
+      "tech": "extract-taste",
+      "href": "https://github.com/ibelick/skills",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
+      "times": 1,
+      "why": "You asked for it to be tracked. Ibelick's agent skill takes a visual reference (a site, an album cover, anything visual) and recreates its design language on a canvas: typography, components, layouts, and motion. A companion to awesome-design-md for building a style profile.",
+      "sources": [
+        {
+          "label": "Ibelick's X post",
+          "url": "https://x.com/Ibelick/status/2128766346716500384"
+        },
+        {
+          "label": "ibelick/skills repo",
+          "url": "https://github.com/ibelick/skills"
+        }
+      ],
+      "ref": "First Dec 6, 9:43 AM CT",
+      "last": "2026-12-06",
+      "first_referenced": "2026-12-06T09:43:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-06T09:43:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "awesome-design-md",
+      "tech": "awesome-design-md",
+      "href": "https://github.com/VoltAgent/awesome-design-md",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
+      "times": 1,
+      "why": "Collects DESIGN.md brand design-system files that coding agents use to match a UI; a likely starting point if you want a Cisco or personal style profile for agents later.",
+      "sources": [
+        {
+          "label": "awesome-design-md repo",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ],
+      "ref": "First Dec 6, 9:12 AM CT",
+      "last": "2026-12-06",
+      "first_referenced": "2026-12-06T09:12:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-06T09:12:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "opencode",
       "tech": "OpenCode",
@@ -218,8 +289,8 @@
       "id": "draw-io-drawio-skill",
       "tech": "draw.io (drawio skill)",
       "href": "https://www.drawio.com/",
-      "cat": "Diagrams & UI",
-      "cat_id": "diagrams-ui",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
       "times": 1,
       "why": "You tried the drawio skill on a 3-tier network diagram (load balancer, three app servers, database). draw.io Desktop 32.8.0 was installed on the Mac, so it exported a PNG as well. It's a hand-editable .drawio format to keep beside Disha's diagram-design and Mermaid.",
       "sources": [
@@ -491,8 +562,8 @@
       "id": "gpui",
       "tech": "GPUI",
       "href": "https://www.gpui.rs/",
-      "cat": "Diagrams & UI",
-      "cat_id": "diagrams-ui",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
       "times": 2,
       "why": "Discord chose Zed's GPU UI framework over Tauri. The leading option if you ever want a native Rust desktop UI. Nov 27: GPUI 201 tutorial written; crates.io gpui 0.2.2 is stale, use gpui-pre snapshots; still parked.",
       "sources": [
@@ -1208,8 +1279,8 @@
       "id": "mermaid-and-native-diagram-tools",
       "tech": "Mermaid and native diagram tools",
       "href": "https://mermaid.js.org/",
-      "cat": "Diagrams & UI",
-      "cat_id": "diagrams-ui",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
       "times": 1,
       "why": "Asked whether you can draw with draw.io, Miro, or Figma, and whether Mermaid renders in the iOS app. It does, and Mermaid is the native, text-based path for architecture diagrams.",
       "sources": [
