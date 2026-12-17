@@ -4,10 +4,10 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-12-13T05:57:18-06:00",
+  "updated": "2026-12-16T20:44:06-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 59,
+  "count": 61,
   "categories": [
     {
       "id": "agents-harnesses",
@@ -47,7 +47,7 @@
     {
       "id": "design-viz",
       "label": "Design & Viz",
-      "count": 6
+      "count": 8
     }
   ],
   "filters": {
@@ -93,6 +93,56 @@
     }
   },
   "items": [
+    {
+      "id": "sidebar-polish",
+      "tech": "sidebar-polish",
+      "href": "https://github.com/julianromli/ai-skills/blob/main/skills/sidebar-polish/SKILL.md",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
+      "times": 1,
+      "why": "You shared Faiz Intifada's post about this skill from julianromli/ai-skills. It's a parametric CSS skill for Linear/Craft-style sidebars, driven by five base variables (`--sb-pad`, `--sb-icon`, `--sb-gap`, `--sb-row`, `--sb-radius`). From those it derives one vertical icon spine, one label X edge, a mirrored right spine, touching rows with a 0px gap, a shared header/top-bar midline, and an icon-rail collapse (`row + 2*pad`) where icons stay on the spine and rows never jump vertically. It ends with a measurable DOM checklist. Verdict: a good single-repo grab for an app shell with a collapsible sidebar, not needed globally. It pairs with the sibling skill `collapsible-sidebar` for `allow-discrete` label fades, collapsed accessibility, and a `transform`-based collapse on heavy views. Install: `npx skills add julianromli/ai-skills --skill sidebar-polish`.",
+      "sources": [
+        {
+          "label": "Faiz Intifada on X",
+          "url": "https://x.com/faizintifada/status/2133098019855782207"
+        },
+        {
+          "label": "sidebar-polish SKILL.md",
+          "url": "https://github.com/julianromli/ai-skills/blob/main/skills/sidebar-polish/SKILL.md"
+        }
+      ],
+      "ref": "First Dec 16 (time n/a)",
+      "last": "2026-12-16",
+      "first_referenced": "2026-12-16",
+      "first_has_time": false,
+      "last_referenced": "2026-12-16",
+      "last_has_time": false
+    },
+    {
+      "id": "jakubkrehel-skills-interfaces-skills",
+      "tech": "jakubkrehel/skills (Interfaces › Skills)",
+      "href": "https://interfaces.dev/magazine/skills",
+      "cat": "Design & Viz",
+      "cat_id": "design-viz",
+      "times": 1,
+      "why": "In Usha's chat you asked whether Jakub Krehel's skill collection is unusually popular compared with other UI/UX agent skills, then asked her to have it added here. It's 19 small, focused UI/UX agent skills (`better-layout`, `better-typography`, `better-accessibility`, `state-machine`, `break`, `viewport-audit`, and others) by Jakub Krehel, a design engineer at Interfere. Popular but not the leader: about 548K installs for the full collection and 14.1K GitHub stars as of Dec 13. On skills.sh, which counts each skill separately, none of his skills is in the top ~280, so each is under about 375K, against Anthropic's `frontend-design` at 1.3M, `ui-taste` at 1.2M, Vercel's `web-design-guidelines` at 980K, `design-taste-frontend` at 900K, `emil-design-eng` at 535K, `ui-ux-pro-max` at 511K and `impeccable` at 485K. Its strength is focused craft, such as rendering every state and stress-testing components. It pairs with `frontend-design` rather than replacing it. Install: `npx skills add jakubkrehel/skills`.",
+      "sources": [
+        {
+          "label": "Jakub Krehel on X",
+          "url": "https://x.com/jakubkrehel/status/2132160217492213776"
+        },
+        {
+          "label": "Interfaces › Skills",
+          "url": "https://interfaces.dev/magazine/skills"
+        }
+      ],
+      "ref": "First Dec 13, 10:17 PM CT",
+      "last": "2026-12-13",
+      "first_referenced": "2026-12-13T22:17:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-13T22:17:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "walkdir-3",
       "tech": "walkdir 3",
