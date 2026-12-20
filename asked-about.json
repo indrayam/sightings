@@ -4,10 +4,10 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-12-17T23:01:11-06:00",
+  "updated": "2026-12-20T06:02:38-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 62,
+  "count": 64,
   "categories": [
     {
       "id": "agents-harnesses",
@@ -22,7 +22,7 @@
     {
       "id": "models",
       "label": "Models",
-      "count": 2
+      "count": 3
     },
     {
       "id": "standards-practices",
@@ -42,7 +42,7 @@
     {
       "id": "infra-platforms",
       "label": "Infra & platforms",
-      "count": 8
+      "count": 9
     },
     {
       "id": "design-viz",
@@ -94,6 +94,48 @@
   },
   "items": [
     {
+      "id": "gemini-helium",
+      "tech": "Gemini Helium",
+      "href": "https://x.com/officiallogank/status/2133964274292982215",
+      "cat": "Models",
+      "cat_id": "models",
+      "times": 1,
+      "why": "Shared Logan Kilpatrick's post and asked to compare rankings, OpenRouter availability, and price against Gemini 4 Neon (your daily driver). Verdict: half the price of Neon and ~2x faster, live on OpenRouter, best as a cheaper sidekick for everyday work and parallel subagents while keeping Neon for hard coding and deep reasoning; added to your Model Pricing Radar Page and Frontier Model Tiers tab.",
+      "sources": [
+        {
+          "label": "Logan Kilpatrick on X (Dec 18)",
+          "url": "https://x.com/officiallogank/status/2133964274292982215"
+        }
+      ],
+      "ref": "Dec 18, 11:07 AM CT",
+      "last": "2026-12-18",
+      "first_referenced": "2026-12-18T11:07:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-18T11:07:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "fly-io-sprites",
+      "tech": "Fly.io Sprites",
+      "href": "https://x.com/daniellockyer/status/2133495260852686962",
+      "cat": "Infra & platforms",
+      "cat_id": "infra-platforms",
+      "times": 1,
+      "why": "Asked what sandbox providers Daniel Lockyer's VPS + OpenCode post referred to, and how an OpenCode host on a VPS delegates remote command execution to Fly.io Sprites. Had Archie and Disha produce a system-design walkthrough and diagrams filed to Obsidian under indrayam/system-design-stack/; fits directly beside your Fly.io hosting stack.",
+      "sources": [
+        {
+          "label": "Daniel Lockyer on X (Dec 17)",
+          "url": "https://x.com/daniellockyer/status/2133495260852686962"
+        }
+      ],
+      "ref": "Dec 17, 10:23 PM CT",
+      "last": "2026-12-17",
+      "first_referenced": "2026-12-17T22:23:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-17T22:23:00-06:00",
+      "last_has_time": true
+    },
+    {
       "id": "magnet-url-bittorrent-p2p-weight-distribution-mistral-nemochonk",
       "tech": "Magnet URL (BitTorrent P2P weight distribution, Mistral NemoChonk)",
       "href": "https://x.com/MistralAI/status/2133584867233268201",
@@ -107,12 +149,66 @@
           "url": "https://x.com/MistralAI/status/2133584867233268201"
         }
       ],
-      "ref": "First Dec 17 (time n/a)",
+      "ref": "Dec 17, 10:59 PM CT",
       "last": "2026-12-17",
-      "first_referenced": "2026-12-17",
+      "first_referenced": "2026-12-17T22:59:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-17T22:59:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "opencode",
+      "tech": "OpenCode",
+      "href": "https://github.com/anomalyco/opencode",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 5,
+      "why": "An open harness that works with any model provider, weighed against Codex and Cursor, then the company behind it. On Dec 5 you asked again whether to run it in place of Grok Build for your OpenRouter models (Google, Meta, Chinese), and whether its desktop app lets you rebind shortcuts (it does, in Settings). Still on the watch list; you haven't decided. Re-asked Dec 17 about why remote-agent setups pair OpenCode on a VPS with sandbox providers like Fly.io Sprites, and how it compares to Pi.",
+      "sources": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/anomalyco/opencode"
+        },
+        {
+          "label": "OpenRouter + OpenCode",
+          "url": "https://openrouter.ai/docs/cookbook/coding-agents/opencode-integration"
+        },
+        {
+          "label": "Desktop app",
+          "url": "https://opencode.ai/desktop"
+        },
+        {
+          "label": "Daniel Lockyer on X (Dec 17)",
+          "url": "https://x.com/daniellockyer/status/2133495260852686962"
+        }
+      ],
+      "ref": "First Oct 3 (time n/a) · Last Dec 17, 10:16 PM CT",
+      "last": "2026-12-17",
+      "first_referenced": "2026-10-03",
       "first_has_time": false,
-      "last_referenced": "2026-12-17",
-      "last_has_time": false
+      "last_referenced": "2026-12-17T22:16:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "pi",
+      "tech": "Pi",
+      "href": "https://github.com/earendil-works/pi",
+      "cat": "Agents & harnesses",
+      "cat_id": "agents-harnesses",
+      "times": 3,
+      "why": "Mario Zechner's minimal coding agent, which may fit your taste better than OpenCode. pi-durable is built on it. Re-asked Dec 17 how Pi compares to OpenCode (more barebones DIY vs OpenCode's batteries-included server/client stack).",
+      "sources": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/earendil-works/pi"
+        }
+      ],
+      "ref": "First Oct 7 (time n/a) · Last Dec 17, 10:20 PM CT",
+      "last": "2026-12-17",
+      "first_referenced": "2026-10-07",
+      "first_has_time": false,
+      "last_referenced": "2026-12-17T22:20:00-06:00",
+      "last_has_time": true
     },
     {
       "id": "sidebar-polish",
@@ -132,12 +228,33 @@
           "url": "https://github.com/julianromli/ai-skills/blob/main/skills/sidebar-polish/SKILL.md"
         }
       ],
-      "ref": "First Dec 16 (time n/a)",
+      "ref": "Dec 16, 7:17 PM CT",
       "last": "2026-12-16",
-      "first_referenced": "2026-12-16",
-      "first_has_time": false,
-      "last_referenced": "2026-12-16",
-      "last_has_time": false
+      "first_referenced": "2026-12-16T19:17:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-16T19:17:00-06:00",
+      "last_has_time": true
+    },
+    {
+      "id": "walkdir-3",
+      "tech": "walkdir 3",
+      "href": "https://x.com/burntsushi5/status/2130128051199426723",
+      "cat": "Rust & data",
+      "cat_id": "rust-data",
+      "times": 2,
+      "why": "You shared BurntSushi's post and said to park it: a ground-up rewrite of Rust's standard recursive directory walker that now handles TOCTOU races (files that change or disappear mid-walk). It matters for any Rust CLI you write that crawls file trees. Before trying it, check what changed in the API from walkdir 2 and whether ignore/ripgrep-style tools are moving to it. Parked on the radar (explore only), and Romy reminds you Wed Dec 16. Re-asked Dec 16 and promoted into the new Rust toolbelt bucket on Sunday Tech Radar.",
+      "sources": [
+        {
+          "label": "BurntSushi on X",
+          "url": "https://x.com/burntsushi5/status/2130128051199426723"
+        }
+      ],
+      "ref": "First Dec 7, 10:11 PM CT · Last Dec 16, 10:19 AM CT",
+      "last": "2026-12-16",
+      "first_referenced": "2026-12-07T22:11:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-16T10:19:00-06:00",
+      "last_has_time": true
     },
     {
       "id": "jakubkrehel-skills-interfaces-skills",
@@ -162,27 +279,6 @@
       "first_referenced": "2026-12-13T22:17:00-06:00",
       "first_has_time": true,
       "last_referenced": "2026-12-13T22:17:00-06:00",
-      "last_has_time": true
-    },
-    {
-      "id": "walkdir-3",
-      "tech": "walkdir 3",
-      "href": "https://x.com/burntsushi5/status/2130128051199426723",
-      "cat": "Rust & data",
-      "cat_id": "rust-data",
-      "times": 1,
-      "why": "You shared BurntSushi's post and said to park it: a ground-up rewrite of Rust's standard recursive directory walker that now handles TOCTOU races (files that change or disappear mid-walk). It matters for any Rust CLI you write that crawls file trees. Before trying it, check what changed in the API from walkdir 2 and whether ignore/ripgrep-style tools are moving to it. Parked on the radar (explore only), and Romy reminds you Wed Dec 16.",
-      "sources": [
-        {
-          "label": "BurntSushi on X",
-          "url": "https://x.com/burntsushi5/status/2130128051199426723"
-        }
-      ],
-      "ref": "First Dec 7, 10:11 PM CT",
-      "last": "2026-12-07",
-      "first_referenced": "2026-12-07T22:11:00-06:00",
-      "first_has_time": true,
-      "last_referenced": "2026-12-07T22:11:00-06:00",
       "last_has_time": true
     },
     {
@@ -254,35 +350,6 @@
       "first_referenced": "2026-12-06T09:12:00-06:00",
       "first_has_time": true,
       "last_referenced": "2026-12-06T09:12:00-06:00",
-      "last_has_time": true
-    },
-    {
-      "id": "opencode",
-      "tech": "OpenCode",
-      "href": "https://github.com/anomalyco/opencode",
-      "cat": "Agents & harnesses",
-      "cat_id": "agents-harnesses",
-      "times": 4,
-      "why": "An open harness that works with any model provider, weighed against Codex and Cursor, then the company behind it. On Dec 5 you asked again whether to run it in place of Grok Build for your OpenRouter models (Google, Meta, Chinese), and whether its desktop app lets you rebind shortcuts (it does, in Settings). Still on the watch list; you haven't decided.",
-      "sources": [
-        {
-          "label": "Repo",
-          "url": "https://github.com/anomalyco/opencode"
-        },
-        {
-          "label": "OpenRouter + OpenCode",
-          "url": "https://openrouter.ai/docs/cookbook/coding-agents/opencode-integration"
-        },
-        {
-          "label": "Desktop app",
-          "url": "https://opencode.ai/desktop"
-        }
-      ],
-      "ref": "First Oct 3 (time n/a) · Last Dec 5, 10:25 PM CT",
-      "last": "2026-12-05",
-      "first_referenced": "2026-10-03",
-      "first_has_time": false,
-      "last_referenced": "2026-12-05T22:25:00-06:00",
       "last_has_time": true
     },
     {
@@ -1281,27 +1348,6 @@
       "first_referenced": "2026-09-29T17:55:00-05:00",
       "first_has_time": true,
       "last_referenced": "2026-10-10",
-      "last_has_time": false
-    },
-    {
-      "id": "pi",
-      "tech": "Pi",
-      "href": "https://github.com/earendil-works/pi",
-      "cat": "Agents & harnesses",
-      "cat_id": "agents-harnesses",
-      "times": 2,
-      "why": "Mario Zechner's minimal coding agent, which may fit your taste better than OpenCode. pi-durable is built on it.",
-      "sources": [
-        {
-          "label": "Repo",
-          "url": "https://github.com/earendil-works/pi"
-        }
-      ],
-      "ref": "First Oct 7 · Last Oct 8 (times n/a)",
-      "last": "2026-10-08",
-      "first_referenced": "2026-10-07",
-      "first_has_time": false,
-      "last_referenced": "2026-10-08",
       "last_has_time": false
     },
     {
