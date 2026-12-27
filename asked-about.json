@@ -4,10 +4,10 @@
   "subtitle": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "description": "Every technology you've asked Archie about since mid-September 2026, most recent first.",
   "footer": "Updated every Sunday with the tech radar: anything you ask about again gets a higher count and a new last date, and rows are never dropped. Past week and Past month are counted from today's date when you open the Page; items with no date show only under All. Times come from voice calls and are in Central Time; where no timestamp survived, the card says \"time n/a\" or \"date n/a\".",
-  "updated": "2026-12-20T06:02:38-06:00",
+  "updated": "2026-12-27T05:51:13-06:00",
   "timezone": "America/Chicago",
   "source_page": "https://cursor.com/canvas/store-32e840fe-082e-4b69-9eed-c8ef45bd8154/d69ce4f5-cf93-4b86-8de1-7344b89e3261",
-  "count": 64,
+  "count": 65,
   "categories": [
     {
       "id": "agents-harnesses",
@@ -37,7 +37,7 @@
     {
       "id": "rust-data",
       "label": "Rust & data",
-      "count": 6
+      "count": 7
     },
     {
       "id": "infra-platforms",
@@ -93,6 +93,31 @@
     }
   },
   "items": [
+    {
+      "id": "temporal-1-0-boas-temporal-crate-was-temporal-rs",
+      "tech": "temporal 1.0 (Boa's Temporal crate, was temporal_rs)",
+      "href": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+      "cat": "Rust & data",
+      "cat_id": "rust-data",
+      "times": 1,
+      "why": "You shared the 1.0 announcement: Boa's Rust implementation of JavaScript's Temporal API, now stable and renamed from temporal_rs, powering Temporal in Chrome, Node.js, Boa and Kiesel. Built for JS engines with JS semantics, so jiff stays your default for Rust services; the two share jiff-tzdb time zone data.",
+      "sources": [
+        {
+          "label": "rustaceans_rs post (Dec 22)",
+          "url": "https://x.com/rustaceans_rs/status/2135478969914826873"
+        },
+        {
+          "label": "Boa release post",
+          "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0"
+        }
+      ],
+      "ref": "Dec 22, 3:44 PM CT",
+      "last": "2026-12-22",
+      "first_referenced": "2026-12-22T15:44:00-06:00",
+      "first_has_time": true,
+      "last_referenced": "2026-12-22T15:44:00-06:00",
+      "last_has_time": true
+    },
     {
       "id": "gemini-helium",
       "tech": "Gemini Helium",
